@@ -1,0 +1,107 @@
+{
+  "id": "mobile-programming-1",
+  "slug": "mobile-programming-1",
+  "title": "Mobile Programming 1",
+  "description": "SiLapor — Aplikasi Pelaporan Android dengan REST API PHP & MySQL. Panduan praktikum end-to-end: 6 aktivitas, 9 endpoint, dan bukti screenshot.",
+  "cover": "assets/images/Cover_SiLapor.svg",
+  "icon": "smartphone",
+  "tags": ["Android", "Kotlin", "PHP", "MySQL"],
+  "menus": [
+    {
+      "id": "materi",
+      "title": "Materi",
+      "path": "content",
+      "order": 1,
+      "items": [
+        {
+          "id": "aktivitas-08",
+          "title": "Aktivitas 8: Backend REST API Autentikasi",
+          "file": "content/Aktivitas_08_Backend_REST_API_Autentikasi_PHP_MySQL_SiLapor.md",
+          "route": "/materi/aktivitas-08",
+          "order": 1,
+          "summary": "Menyiapkan database users dan endpoint register, login, profile, serta logout."
+        },
+        {
+          "id": "aktivitas-09",
+          "title": "Aktivitas 9: Setup Proyek Android & Koneksi API",
+          "file": "content/Aktivitas_09_Android_Setup_Koneksi_API_Autentikasi_SiLapor.md",
+          "route": "/materi/aktivitas-09",
+          "order": 2,
+          "summary": "Membuat project SiLapor, konfigurasi Gradle, tema, manifest, dan layer network Retrofit."
+        },
+        {
+          "id": "aktivitas-10",
+          "title": "Aktivitas 10: UI & Sesi Autentikasi",
+          "file": "content/Aktivitas_10_Android_UI_Sesi_Autentikasi_SiLapor.md",
+          "route": "/materi/aktivitas-10",
+          "order": 3,
+          "summary": "Membangun antarmuka autentikasi Android dan sesi token dengan SharedPreferences."
+        },
+        {
+          "id": "aktivitas-11",
+          "title": "Aktivitas 11: Backend CRUD Laporan",
+          "file": "content/Aktivitas_11_Backend_REST_API_CRUD_Laporan_PHP_MySQL_SiLapor.md",
+          "route": "/materi/aktivitas-11",
+          "order": 4,
+          "summary": "Membuat tabel laporan, helper token, dan endpoint create, list, detail, update, delete."
+        },
+        {
+          "id": "aktivitas-12",
+          "title": "Aktivitas 12: Model, Endpoint & Daftar Laporan",
+          "file": "content/Aktivitas_12_Android_Setup_Daftar_Laporan_SiLapor.md",
+          "route": "/materi/aktivitas-12",
+          "order": 5,
+          "summary": "Menyiapkan model data laporan, endpoint Retrofit, dan daftar laporan di Android."
+        },
+        {
+          "id": "aktivitas-13",
+          "title": "Aktivitas 13: Form Tambah/Ubah, Detail & Hapus",
+          "file": "content/Aktivitas_13_Android_Form_Detail_Laporan_SiLapor.md",
+          "route": "/materi/aktivitas-13",
+          "order": 6,
+          "summary": "Membuat form tambah/ubah, detail, hapus, dan menguji CRUD end-to-end di Android."
+        }
+      ]
+    },
+    {
+      "id": "referensi",
+      "title": "Referensi",
+      "path": "",
+      "order": 2,
+      "items": [
+        {
+          "id": "api-spec",
+          "title": "API Spec",
+          "file": "api-spec/README.md",
+          "route": "/referensi/api-spec",
+          "order": 1,
+          "summary": "Kontrak 9 endpoint REST API, autentikasi Bearer token, dan format respons."
+        },
+        {
+          "id": "screenshots",
+          "title": "Panduan Bukti Screenshot",
+          "file": "assets/screenshots/README.md",
+          "route": "/referensi/screenshots",
+          "order": 2,
+          "summary": "Daftar screenshot yang harus diambil sebagai bukti praktikum."
+        }
+      ]
+    },
+    {
+      "id": "tentang",
+      "title": "Tentang",
+      "path": "",
+      "order": 3,
+      "items": [
+        {
+          "id": "tentang-proyek",
+          "title": "Tentang Proyek",
+          "file": "README.md",
+          "route": "/tentang/proyek",
+          "order": 1,
+          "summary": "Gambaran project, arsitektur, stack teknologi, dan cara menjalankan."
+        }
+      ]
+    }
+  ]
+}
