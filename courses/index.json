@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-15T10:09:25.784Z",
+  "generatedAt": "2026-12-15T10:19:23.850Z",
   "courses": [
     {
       "id": "mobile-programming-1",
@@ -16,12 +16,12 @@
         "PHP",
         "MySQL"
       ],
-      "updatedAt": "2026-12-15T10:09:25.779Z"
+      "updatedAt": "2026-12-15T10:19:23.845Z"
     },
     {
-      "id": "mobile-programming-1",
-      "slug": "mobile-programming-1",
-      "title": "Mobile Programming 1",
+      "id": "mobile-programming-2",
+      "slug": "mobile-programming-2",
+      "title": "Mobile Programming 2",
       "description": "SiLapor — Aplikasi Pelaporan Android dengan REST API PHP & MySQL. Panduan praktikum end-to-end: 6 aktivitas, 9 endpoint, dan bukti screenshot.",
       "path": "courses/mobile-programming-2",
       "cover": "courses/mobile-programming-2/assets/images/Cover_SiLapor.svg",
@@ -32,7 +32,7 @@
         "PHP",
         "MySQL"
       ],
-      "updatedAt": "2026-12-15T10:09:25.779Z"
+      "updatedAt": "2026-12-15T10:19:23.845Z"
     }
   ]
 }
