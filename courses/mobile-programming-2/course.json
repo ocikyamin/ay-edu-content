@@ -1,7 +1,7 @@
 {
-  "id": "mobile-programming-1",
-  "slug": "mobile-programming-1",
-  "title": "Mobile Programming 1",
+  "id": "mobile-programming-2",
+  "slug": "mobile-programming-2",
+  "title": "Mobile Programming 2",
   "description": "SiLapor — Aplikasi Pelaporan Android dengan REST API PHP & MySQL. Panduan praktikum end-to-end: 6 aktivitas, 9 endpoint, dan bukti screenshot.",
   "cover": "assets/images/Cover_SiLapor.svg",
   "icon": "smartphone",
