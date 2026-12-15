@@ -1,32 +1,22 @@
 {
   "version": 1,
-<<<<<<< HEAD
-  "generatedAt": "2026-12-15T08:48:52.172Z",
-  "courses": [
-    {
-      "id": "contoh-matkul",
-      "slug": "contoh-matkul",
-      "title": "Contoh Matkul",
-      "description": "Deskripsi mata kuliah.",
-      "path": "courses/contoh-matkul",
-      "cover": "",
-      "icon": "book",
-      "tags": [],
-      "updatedAt": "2026-12-15T08:48:52.172Z"
-=======
-  "generatedAt": "2026-04-04T00:00:00Z",
+  "generatedAt": "2026-12-15T09:04:03.087Z",
   "courses": [
     {
       "id": "mobile-programming-1",
       "slug": "mobile-programming-1",
       "title": "Mobile Programming 1",
-      "description": "SiLapor — Aplikasi Pelaporan Android dengan REST API PHP & MySQL. Praktikum end-to-end (Aktivitas 8-13).",
+      "description": "SiLapor — Aplikasi Pelaporan Android dengan REST API PHP & MySQL. Panduan praktikum end-to-end: 6 aktivitas, 9 endpoint, dan bukti screenshot.",
       "path": "courses/mobile-programming-1",
       "cover": "courses/mobile-programming-1/assets/images/Cover_SiLapor.svg",
       "icon": "smartphone",
-      "tags": ["Android", "Kotlin", "PHP", "MySQL"],
-      "updatedAt": "2026-04-04T00:00:00Z"
->>>>>>> e1372cd (update konten)
+      "tags": [
+        "Android",
+        "Kotlin",
+        "PHP",
+        "MySQL"
+      ],
+      "updatedAt": "2026-12-15T09:04:03.087Z"
     }
   ]
 }
