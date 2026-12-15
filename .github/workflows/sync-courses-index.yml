@@ -1,0 +1,68 @@
+name: Sync courses index
+
+on:
+  push:
+    paths:
+      - "courses/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Generate courses/index.json
+        run: |
+          node - <<'NODE'
+          const fs = require('fs');
+          const path = require('path');
+
+          const root = 'courses';
+          const dirs = fs.existsSync(root)
+            ? fs.readdirSync(root, { withFileTypes: true }).filter(d => d.isDirectory()).map(d => d.name)
+            : [];
+
+          const courses = [];
+          for (const dir of dirs) {
+            const file = path.join(root, dir, 'course.json');
+            if (!fs.existsSync(file)) continue;
+            const course = JSON.parse(fs.readFileSync(file, 'utf8'));
+            courses.push({
+              id: course.id || dir,
+              slug: course.slug || dir,
+              title: course.title || dir,
+              description: course.description || '',
+              path: `courses/${dir}`,
+              cover: course.cover ? `courses/${dir}/${String(course.cover).replace(/^\.\//, '')}` : '',
+              icon: course.icon || 'book',
+              tags: Array.isArray(course.tags) ? course.tags : [],
+              updatedAt: new Date().toISOString()
+            });
+          }
+
+          courses.sort((a, b) => a.title.localeCompare(b.title, 'id'));
+          const payload = { version: 1, generatedAt: new Date().toISOString(), courses };
+          fs.mkdirSync(root, { recursive: true });
+          fs.writeFileSync(path.join(root, 'index.json'), JSON.stringify(payload, null, 2) + '\n');
+          console.log(`synced ${courses.length} courses`);
+          NODE
+
+      - name: Commit index
+        run: |
+          if git diff --quiet -- courses/index.json; then
+            echo "No changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add courses/index.json
+          git commit -m "chore: sync courses index"
+          git push

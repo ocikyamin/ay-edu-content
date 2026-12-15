@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "generatedAt": "",
+  "courses": [
+    {
+      "id": "contoh-matkul",
+      "slug": "contoh-matkul",
+      "title": "Contoh Matkul",
+      "description": "Deskripsi singkat mata kuliah.",
+      "path": "courses/contoh-matkul",
+      "cover": "",
+      "icon": "book",
+      "tags": [],
+      "updatedAt": ""
+    }
+  ]
+}
